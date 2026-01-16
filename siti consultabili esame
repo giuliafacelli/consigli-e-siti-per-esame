@@ -1,0 +1,20 @@
+Care studentesse/cari studenti, riguardo l’esame scritto (primo appello 20 gennaio, secondo appello 4 febbraio), vi ricordo che è previsto solo l’utilizzo dei PC dei laboratori.
+
+A tal proposito, è stata richiesto all’Ateneo/ai sistemisti l’istallazione di PyCharm, DBeaver e MySQL server. A breve verrà fornita una guida che si consiglia di leggere prima dell’esame.
+
+Durante la prova l’accesso ad Internet sarà disabilitato. Sarà possibile accedere solo a GitHub (per scaricare il progetto d’esame ed a quanto realizzato dalla docenza/da ciascuno di voi) ed ai siti con la documentazione di Python e dei plugin/delle librerie utilizzati/e durante l’insegnamento (Flet, mysql-connector e NetworkX):
+
+https://docs.python.org/ 
+https://www.jetbrains.com/help/pycharm/getting-started.html
+https://dbeaver.com/docs/dbeaver/
+https://docs.flet.dev/api-reference/
+https://pypi.org/project/mysql-connector-python/
+https://dev.mysql.com/doc/connector-python/en/
+https://networkx.org/documentation/stable/reference/index.html
+Durante l’esame scritto sarà possibile utilizzare tutto il materiale reso disponibile o sviluppato nell’insegnamento come pure libri di testo ed appunti in formato cartaceo o digitale. In particolare, per la parte relativa alle interrogazioni SQL, si suggerisce di portare con sé il materiale utilizzato/realizzato nell’insegnamento di Basi di dati.
+
+Saranno utilizzati più laboratori. Verrà pubblicata a breve una suddivisione alfabetica. Siete invitati a presentarvi davanti al laboratorio assegnato con il dovuto anticipo per l’appello (almeno 15 minuti prima), l’accesso ai calcolatori e le configurazioni del caso (login su GitHub, installazione DBeaver, avvio del server MySql già installato, fork del progetto d’esame nel proprio account GitHub e clone del progetto in PyCharm sul calcolatore del laboratorio). Si consiglia di verificare le credenziali GitHub prima dell’esame.
+
+Terminata la configurazione avrà inizio l’esame scritto, della durata di 2 ore. Sarà necessario configurare il database a partire dallo script SQL fornito e risolvere i problemi relativi alle due parti (costruzione del/operazioni sul grafo, ricorsione). Al termine, sarà necessario effettuare un commit/push sul proprio account GitHub.
+
+Dopo l’esame scritto sarete invitati a spostarvi presso il LEP per la verifica della prima parte (massimo 18-21 punti) e la discussione delle esercitazioni di laboratorio (in proporzione alle esercitazioni effettivamente consegnate, massimo 2 punti, confermati in caso di verifica positiva). Verifica e discussioni individuali si baseranno su quanto presente su GitHub e saranno ragionevolmente organizzate su più turni nella stessa giornata in considerazione dello spazio disponibile al LEP. La seconda parte (che assegnerà i punti restanti) sarà invece valutata dalla docenza nei giorni successivi. La lode verrà assegnata al raggiungimento di una valutazione pari o superiore 31.50. 
